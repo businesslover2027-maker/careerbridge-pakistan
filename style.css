@@ -741,3 +741,37 @@ textarea:focus {
         border: none;
     }
 }
+
+/* CAREER GUIDES */
+.career-guides {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 30px 20px;
+}
+
+.career-guides .section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.guide-card {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    border-left: 4px solid #247ba0;
+}
+
+.guide-card h3 {
+    color: #123c69;
+    margin-bottom: 10px;
+}
+
+.guide-card a {
+    display: inline-block;
+    color: #247ba0;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 10px;
+}
