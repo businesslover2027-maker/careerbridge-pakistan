@@ -115,51 +115,42 @@
                 <div class="section-title">
                     <h2>Featured Jobs</h2>
                     <p>Explore sample job listings. Verify vacancies with employers before applying.</p>
-                </div>
-                <div class="jobs-grid" id="jobsGrid">
-                    <article class="job-card">
-                        <span class="job-tag">Demo Listing</span>
-                        <h3>Junior Web Developer</h3>
-                        <p class="job-company">Sample Technology Company</p>
-                        <div class="job-details">
-                            <span>📍 Karachi</span>
-                            <span>Full Time</span>
-                        </div>
-                        <p>Entry-level web development opportunity.</p>
-                        <button class="btn btn-primary apply-btn" type="button" data-job="Junior Web Developer">Apply Now</button>
-                    </article>
+              
+<div class="jobs-grid" id="jobsGrid">
 
-                    <article class="job-card">
-                        <span class="job-tag">Demo Listing</span>
-                        <h3>Digital Marketing Assistant</h3>
-                        <p class="job-company">Sample Marketing Agency</p>
-                        <div class="job-details">
-                            <span>📍 Lahore</span>
-                            <span>Part Time</span>
-                        </div>
-                        <p>Learn digital marketing and campaign management.</p>
-                        <button class="btn btn-primary apply-btn" type="button" data-job="Digital Marketing Assistant">Apply Now</button>
-                    </article>
-<article class="job-card">
-    <span class="job-tag">Official Job Portals</span>
-    <h3>Find Verified Government Jobs</h3>
-    <p>Explore current government job vacancies through official portals.</p>
-    <a href="https://njp.gov.pk/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Explore NJP Jobs</a>
-    <a href="https://jobs.gov.pk/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Explore NEXT Jobs</a>
-</article>
-                    <article class="job-card">
-                        <span class="job-tag">Demo Listing</span>
-                        <h3>Graphic Designer</h3>
-                        <p class="job-company">Sample Creative Studio</p>
-                        <div class="job-details">
-                            <span>📍 Remote</span>
-                            <span>Remote</span>
-                        </div>
-                        <p>Creative design role for a growing team.</p>
-                        <button class="btn btn-primary apply-btn" type="button" data-job="Graphic Designer">Apply Now</button>
-                    </article>
-                </div>
-            </div>
+    <article class="job-card">
+        <span class="job-tag">Official Government Portal</span>
+        <h3>National Jobs Portal (NJP)</h3>
+        <p>
+            Explore government job advertisements in Pakistan.
+            Check eligibility, qualifications and deadlines on the
+            official portal.
+        </p>
+        <a href="https://njp.gov.pk/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-primary">
+            Visit NJP
+        </a>
+    </article>
+
+    <article class="job-card">
+        <span class="job-tag">Official Employment Portal</span>
+        <h3>NEXT Jobs Portal</h3>
+        <p>
+            Visit the employment portal to explore available
+            opportunities and official application information.
+        </p>
+        <a href="https://jobs.gov.pk/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-primary">
+            Visit NEXT
+        </a>
+    </article>
+
+</div>
+
         </section>
 
         <!-- INTERNSHIPS -->
@@ -409,14 +400,6 @@
         </section>
         
 <!-- CAREER GUIDES SECTION -->
- <div class="guide-card">
-    <h3>Free Online Courses in Pakistan</h3>
-    <p>
-        Explore free online courses, digital skills and
-        training programmes available for Pakistani students.
-    </p>
-    <a href="free-online-courses-pakistan.html">Read Full Guide →</a>
-</div>
 <section class="career-guides" id="career-guides">
     <div class="section-heading">
         <h2>Career Guides</h2>
@@ -431,7 +414,14 @@
         </p>
         <a href="government-jobs-guide.html">Read Full Guide →</a>
     </div>
-
+<div class="guide-card">
+    <h3>Free Online Courses in Pakistan</h3>
+    <p>
+        Explore free online courses, digital skills and
+        training programmes available for Pakistani students.
+    </p>
+    <a href="free-online-courses-pakistan.html">Read Full Guide →</a>
+</div>
     <div class="guide-card">
         <h3>Scholarships Guide</h3>
         <p>Explore scholarship information and useful resources.</p>
@@ -455,7 +445,8 @@
     <div class="modal" id="applicationModal">
         <div class="modal-content">
             <button class="modal-close" id="closeModal" type="button" aria-label="Close">&times;</button>
-            <h2>Job Application</h2>
+            <h2>Demo Job Application</h2>
+<p>This is a demonstration form only. No real job application will be submitted.</p>
             <p id="selectedJob">Selected position</p>
             <form id="applicationForm">
                 <div class="form-group">
@@ -492,6 +483,10 @@
             </p>
 
             <form id="contactForm">
+                <p>
+    We use your contact details only to respond to your enquiry.
+    Please do not share passwords or sensitive personal information.
+</p>
                 <input type="text" id="contactName"
                     placeholder="Your Name" required>
 
